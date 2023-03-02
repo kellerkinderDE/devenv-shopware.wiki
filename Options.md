@@ -1,5 +1,5 @@
 # kellerkinder.phpVersion
-Allows to define the used PHP Version. For supported versions, see [Different PHP versions](Home.md#different-php-versions)
+Allows to define the used PHP Version. For supported versions, see [Different PHP versions](Home#different-php-versions)
 
 *_Example_*
 ```
