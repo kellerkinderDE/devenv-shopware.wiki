@@ -1,5 +1,22 @@
 # Updates
 
+## v2.1.0
+* We support now the newest version of [shopware-cli](https://github.com/FriendsOfShopware/shopware-cli/releases), which be installed directly. To do this, you just need to adjust the following in your `devenv.yaml`
+  ```yml
+    ...
+    kellerkinder:
+      url: github:kellerkinderDE/devenv-shopware?ref=v2.1.0
+      flake: false
+    ...
+    froshpkgs:
+      url: github:FriendsOfShopware/nur-packages
+      inputs:
+        nixpkgs:
+          follows: "nixpkgs"
+    ...
+  ```
+* The following configuration types have been changed from `string` to `ìnt`: `kellerkinder.httpPort` and `kellerkinder.httpsPort`
+* For stability reasons, we use the stable branch `nixos-23.11` instead of `nixos-unstable` in our examples.
 
 ## v2.0.0
 * If you still want to use custom ports, take a look at the [options](Options#kellerkinder-httpPort).
